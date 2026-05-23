@@ -1,0 +1,61 @@
+{
+  "user": [
+    {
+      "name": "shifa",
+      "email": "shifa@gmail.com",
+      "place": "perinthalmanna",
+      "age": "19",
+      "id": "Hz-eTuDt8HE"
+    },
+    {
+      "name": "safa",
+      "email": "safa@gmail.com",
+      "place": "kozhikode",
+      "age": "17",
+      "id": "yYydBOg88MI"
+    },
+    {
+      "name": "amal",
+      "email": "amal@gmail.com",
+      "place": "perinthalmanna",
+      "age": "18",
+      "id": "wuw41u46irU"
+    },
+    {
+      "name": "shahma",
+      "email": "shahma@gmail.com",
+      "place": "koramkode",
+      "age": "17",
+      "id": "WFeYUaKJOG8"
+    },
+    {
+      "name": "ashmil",
+      "email": "ashmil@gmail.com",
+      "place": "koramkode",
+      "age": "10",
+      "id": "liM2T_NyP8I"
+    },
+    {
+      "name": "sarji",
+      "email": "sarji@gmail.com",
+      "place": "malappuram",
+      "age": "19",
+      "id": "2mQgWIK29xA"
+    },
+    {
+      "name": "sarji mhd",
+      "email": "sarji@gmail.com",
+      "place": "malappuram",
+      "age": "19",
+      "id": "rncvb1CjZ14"
+    },
+    {
+      "name": "boopathy",
+      "email": "boopathy@gmail.com",
+      "place": "kannur",
+      "age": "23",
+      "id": "LD4SiSy-tIo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
